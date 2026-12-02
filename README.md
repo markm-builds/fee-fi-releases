@@ -88,6 +88,36 @@ Then repeat steps 1 and 2 every week or two. Your Inbox empties as files are imp
 
 **Back up:** Settings → Backups → **Back up now** puts a copy in your fee.fi folder's `Backups`. Copy that to a USB drive or your own cloud storage now and then.
 
+## Keeping fee.fi private
+
+fee.fi can ask for a password before it shows anything. Turn it on in
+**Settings → Security**, or when you first set fee.fi up.
+
+It is meant for one thing: stopping someone who shares your PC **and your
+Windows login** from opening fee.fi and reading your finances. It is not
+protection against someone determined — your data files are not encrypted, and
+the statements and backups in your fee.fi folder stay readable. If you want
+real separation, give each person their own Windows account; each one gets its
+own fee.fi.
+
+When you turn the lock on, fee.fi shows you a **recovery code** once. Write it
+down or print it and keep it somewhere away from the PC. If you forget your
+password, that code is how you set a new one.
+
+**Lost both?** Close fee.fi, then delete this file:
+
+```
+%LOCALAPPDATA%\fee.fi\lock.json
+```
+
+The lock is gone and your data is untouched. That is on purpose: a password
+that keeps a child out should never keep you out.
+
+**Hide amounts** is the other half, and needs no password. The button at the
+bottom of the menu — or Ctrl+H — replaces every dollar figure on screen with
+`••••` until you switch it back. Useful when somebody can see your screen. It
+changes only what is displayed.
+
 ## Updating
 
 **Settings → Updates → Check for updates.** If there's a newer fee.fi, it shows the version and the download size, links to what's new, and updates when you say so. Only the changed parts are downloaded. Your data is backed up before the update is applied.
