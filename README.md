@@ -29,7 +29,7 @@ Your pay, taxes, savings and net worth, worked out for the whole year.
 
 - **Upload pay statements:** read a PDF statement from your payroll site. Only the figures are kept, never the file.
 - **Paychecks** and **Pay breakdown:** every paycheck in the year, and where your gross pay goes.
-- **Taxes:** whether you're heading for a refund or a bill, federal and state, why, and what to change on your W-4.
+- **Taxes:** whether you're heading for a refund or a bill, federal and state, why, and what to change on your W-4. Every figure opens to show how it was worked out, job by job, so you can see where a difference came from.
 - **Health, Savings, Net worth** and **Investment statements:** your HSA and health costs, what's going into each account, and the household's balance sheet by quarter.
 - **Scenarios:** try a change (a bigger 401(k), a W-4 tweak, a bonus) and see the effect before you make it.
 - **Year-end:** what's left to do before 31 December, in January, and by 15 April.
